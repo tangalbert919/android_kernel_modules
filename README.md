@@ -15,6 +15,9 @@ This repository exists primarily to reconstruct the Git history for Qualcomm ker
 | oneplus/sm6375_t_13.1_nce3lite-audio | Nord CE 3 Lite | LA.UM.9.16.r1-12500-MANNAR.QSSI13.0 |
 | oneplus/sm6375_t_13.1_nce3lite-camera | Nord CE 3 Lite | LA.UM.9.16.r1-07800-MANNAR.0 |
 | oneplus/sm6375_t_13.1_nce3lite-display | Nord CE 3 Lite | LA.UM.9.16.r1-12400-MANNAR.QSSI13.0 |
+| oneplus/sm6375_u_14.0.0_nord_n30-audio | Nord N30 | LA.UM.9.16.r1-12500-MANNAR.QSSI13.0 |
+| oneplus/sm6375_u_14.0.0_nord_n30-camera | Nord N30 | LA.UM.9.16.r1-08800-MANNAR.0 |
+| oneplus/sm6375_u_14.0.0_nord_n30-display | Nord N30 | LA.UM.9.16.r1-12400-MANNAR.QSSI13.0 |
 
 ## Oppo
 | Branch | Device | Base tag |
