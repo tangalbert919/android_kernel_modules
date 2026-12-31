@@ -22,6 +22,7 @@ This repository exists primarily to reconstruct the Git history for Qualcomm ker
 ## Oppo
 | Branch | Device | Base tag |
 |---|---|--|
+| oppo/sm4250_r_11.1_a32-camera | Oppo A32 | LA.UM.8.15.r1-07500-KAMORTA.0 |
 | oppo/sm6375_s_12.1_a96-audio | Oppo A96 | LA.UM.9.16.r1-08100-MANNAR.0 |
 | oppo/sm6375_s_12.1_a96-camera | Oppo A96 | LA.UM.9.16.r1-07800-MANNAR.0 |
 | oppo/sm6375_s_12.1_a96-display | Oppo A96 | LA.UM.9.16.r1-08100-MANNAR.0 |
